@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<blog_futbol idioma="es">
+    <configuracion>
+        <titulo>Calendario de partidos de fútbol</titulo>
+        <logo src="imagen-del-blog.jpg" alt="Logo del blog"/>
+    </configuracion>
+
+    <informacion_general>
+        <biografia>
+            <autor>Pablo</autor>
+            <descripcion>Soy Pablo, creador y redactor de este blog dedicado al análisis futbolístico y las previsiones deportivas. Mi objetivo es ofrecer una mirada detallada antes del pitido inicial, repasando el estado de forma de los clubes, las claves tácticas y los datos más relevantes para anticipar lo que puede ocurrir en el terreno de juego.</descripcion>
+        </biografia>
+
+        <proposito>
+            <introduccion>Bienvenido a este espacio dedicado al análisis y la predicción de partidos de fútbol. Aquí no nos guiamos por simples corazonadas ni por el escudo de cada equipo, sino por los datos reales que explican lo que ocurre sobre el césped.</introduccion>
+            <objetivo>Nuestro objetivo es ofrecerte información clara, útil y bien argumentada antes de cada jornada para que tengas una visión completa de cada encuentro:</objetivo>
+            <pilares>
+                <pilar titulo="Pronósticos fundamentados">Predicciones para los partidos más destacados de la semana, siempre respaldadas por argumentos objetivos y fáciles de entender.</pilar>
+                <pilar titulo="Bajas y alineaciones">Repasamos los lesionados, sancionados y posibles rotaciones que pueden alterar el equilibrio de un partido.</pilar>
+                <pilar titulo="Contexto y tácticas">Evaluamos lo que se juega cada equipo, la presión de la clasificación y cómo encajan sus estilos de juego.</pilar>
+            </pilares>
+        </proposito>
+    </informacion_general>
+
+    <guia_dificultad>
+        <nivel estrellas="1" etiqueta="Muy baja">Favorito muy claro</nivel>
+        <nivel estrellas="2" etiqueta="Baja">Baja</nivel>
+        <nivel estrellas="3" etiqueta="Media">Partido disputado</nivel>
+        <nivel estrellas="4" etiqueta="Alta">Alta</nivel>
+        <nivel estrellas="5" etiqueta="Máxima">Resultado muy imprevisible</nivel>
+    </guia_dificultad>
+
+    <partidos>
+        <partido id="1" competicion="Champions League" jornada="J5">
+            <fecha_hora>Miércoles 25 nov - 21:00</fecha_hora>
+            <equipos>
+                <local>Atlético de Madrid</local>
+                <visitante>Viking FK</visitante>
+            </equipos>
+            <pronostico>
+                <dificultad estrellas="2" valoracion="★★☆☆☆">Baja</dificultad>
+                <clave_resumen>El Atleti busca acercarse al Top 8 en el Metropolitano</clave_resumen>
+            </pronostico>
+            <analisis>
+                <contexto>El Atlético de Madrid cumplió con el guion previsto en el Riyadh Air Metropolitano y sumó tres puntos vitales para escalar posiciones en la fase de liga tras haber cosechado solo cuatro puntos en las primeras cuatro jornadas. Como anticipaba la dificultad baja (★★☆☆☆) del pronóstico, los de Diego Simeone impusieron su jerarquía desde el inicio ante un Viking FK valiente con balón, pero muy frágil en las áreas y condicionado por su falta de pegada de lejos.</contexto>
+                <bajas_alineaciones>
+                    <punto titulo="El once y las ausencias del Atleti">Pese a contar con las bajas por lesión de Cristian Romero y Ademola Lookman, Simeone apostó por un 4-4-2 muy reconocible: Oblak; Marcos Llorente, Le Normand, Hancko, Grimaldo; Lee Kang-in, Johnny Cardoso, Koke, Álex Baena; Julián Alvarez y Alexander Sørloth.</punto>
+                    <punto titulo="El plan del Viking FK">El conjunto noruego, lastrado también por varias ausencias defensivas (Bærtelsen, Bjørshol, Roseth), salió con un 4-3-3 ofensivo liderado por Tripić y Botheim en punta, dejando en el banquillo de inicio a su máximo goleador, Peter Christiansen.</punto>
+                    <punto titulo="Rotaciones pensando en el calendario">Con el duelo encarrilado en la primera mitad, Simeone movió el árbol tras el descanso dando entrada a Pablo Barrios, Jonathan David y Giuliano Simeone antes de la hora de juego para dosificar esfuerzos de cara a los próximos compromisos ligueros.</punto>
+                </bajas_alineaciones>
+                <datos_tactica>
+                    <punto titulo="Pegada temprana y gestión de ritmos">El partido quedó resuelto en apenas cinco minutos de efectividad letal. Alexander Sørloth abrió el marcador en el minuto 18 (19' tras confirmación del VAR), aplicando la ley del ex ante sus compatriotas, y Julián Alvarez amplió la ventaja en el 23' (24' oficial) con un gran lanzamiento de falta directa.</punto>
+                    <punto titulo="Posesión engañosa vs. peligro real">Aunque el Viking FK logró equilibrar e incluso superar ligeramente la cuota de balón (51 % de posesión y 89 % de acierto en el pase frente al 49 % local), su dominio fue estéril. El Atlético cedió metros de forma controlada en la segunda parte y castigó cada espacio: 22 remates totales (10 a puerta) para los rojiblancos por apenas 9 disparos (solo 1 entre palos) del cuadro noruego.</punto>
+                    <punto titulo="Solidez atrás y cierre con superioridad">Dávid Hancko y Robin Le Normand sostuvieron sin fisuras la zaga local, mientras que el guardameta visitante L'ubomír Belko evitó una goleada mayor con 7 intervenciones de mérito. El tramo final estuvo marcado por la expulsión del central visitante Henrik Falchener en el minuto 90 tras revisión del VAR.</punto>
+                </datos_tactica>
+                <conclusion>Victoria solvente y sin sobresaltos para un Atlético de Madrid que hizo los deberes en media hora, protegió su portería a cero y se mete de lleno en la pelea por los puestos de acceso directo a octavos.</conclusion>
+            </analisis>
+        </partido>
+</blog_futbol>
